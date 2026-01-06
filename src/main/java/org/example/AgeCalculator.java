@@ -4,8 +4,10 @@ import java.util.Scanner;
 
 public class AgeCalculator {
     public int calculate(int max, int age) {
+        if (age < 0 || max < 0 || age > max) {
+            return -1;
+        } else {
 
-        if (age <= max) {
             Scanner input = new Scanner(System.in);
 
             System.out.print("Enter your age: ");
@@ -18,8 +20,6 @@ public class AgeCalculator {
 
             input.close();
             return yearsLeft;
-        } else {
-            return -1;
         }
     }
 }
